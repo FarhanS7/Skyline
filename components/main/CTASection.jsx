@@ -62,9 +62,9 @@ const CTASection = () => {
 
           {/* Description */}
           <p className="text-xl text-gray-600 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Partner with Skyline to create cutting-edge digital solutions that
-            drive results. From concept to deployment, we're with you every step
-            of the way.
+            Partner with AutoZen Dev to create cutting-edge digital solutions
+            that drive results. From concept to deployment, we're with you every
+            step of the way.
           </p>
 
           {/* CTA Buttons */}

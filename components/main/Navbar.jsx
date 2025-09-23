@@ -47,7 +47,7 @@ const Navbar = () => {
                 className="text-2xl font-bold text-black tracking-tight hover:opacity-70 transition-opacity duration-300 group"
               >
                 <span className="relative">
-                  Skyline
+                  AutoZen Dev
                   <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-black to-gray-600 group-hover:w-full transition-all duration-500 ease-out" />
                 </span>
               </a>

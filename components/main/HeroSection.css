@@ -1,0 +1,67 @@
+.hero-section-unique {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background-color: #f0f0f0;
+  color: #111;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.particle-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.hero-content-unique {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title-unique {
+  font-size: 7vw;
+  font-weight: 800;
+  line-height: 1.1;
+  margin: 0;
+  letter-spacing: -0.02em;
+  /* This clipping path prevents text from appearing outside its container during animation */
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+/* This is for the SplitText plugin to work correctly */
+.hero-title-unique .char {
+  display: inline-block;
+}
+
+.hero-subtitle-unique {
+  font-size: 1.5rem;
+  margin: 20px 0 40px;
+  font-weight: 400;
+  max-width: 600px;
+}
+
+.hero-button-unique {
+  background-color: #111;
+  color: #f0f0f0;
+  border: none;
+  padding: 20px 40px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hero-button-unique:hover {
+  transform: scale(1.1);
+}

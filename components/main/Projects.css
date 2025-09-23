@@ -1,0 +1,63 @@
+.projects-container {
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.projects-container .back {
+  position: absolute;
+  background: #f0f0f0;
+  top: 2rem;
+  left: 0.75rem;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 50;
+}
+
+.projects-container .back svg {
+  color: #000;
+}
+
+.projects-title {
+  text-align: center;
+  color: #000;
+  text-transform: uppercase;
+  padding-top: 40px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.projects-container .container {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.projects-container .card-container {
+  position: relative;
+  height: 300px;
+  aspect-ratio: 4/5;
+}
+
+.projects-container img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: auto;
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+  transition: all 1s ease-out;
+}
+
+.projects-container img:hover {
+  transform: scale(1.1);
+}
